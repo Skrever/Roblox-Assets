@@ -1,10 +1,18 @@
 # Package guide
 
+## Choose the branch
+
+Use the [style guide](../AGENTS.md) to choose `studs`, `lowpoly` or `real`. Each has an independent history of models and revisions. The root `STYLE` file sets the style automatically. Never edit it to reclassify a model.
+
+For example, a toy pine built from studded blocks belongs in `studs`. A pine with faceted tiers and flat greens goes in `lowpoly`. A naturally proportioned pine with detailed bark and needles goes in `real`. All three may use the ID `snow-pine`. Give different models distinct IDs within each branch.
+
 ## Add a model
 
-Use a full checkout and run commands from the repository root. Start with `python3 tools/assets.py find lamp` to check for an existing model. The following example assumes the files are outside the checkout.
+Use a clean full checkout of the approved style branch and run commands from the repository root. Start with `python3 tools/assets.py find lamp` to check for an existing model. The following example assumes the files are outside the checkout.
 
 ```sh
+git switch lowpoly
+python3 tools/assets.py check
 python3 tools/assets.py add props winter-lamp \
   --name "Winter Lamp" --summary "Snow-covered street lamp with a wooden post." \
   --tags winter wood light village --size 2 8 2 --pivot "Base center" \
@@ -13,11 +21,11 @@ python3 tools/assets.py add props winter-lamp \
 python3 tools/assets.py check
 ```
 
-This creates `assets/props/winter-lamp/` and refreshes `catalog.jsonl`. No original is moved. For a batch, repeat once per selected model and use a shared tag for the set. Isolate each source, export and preview from multi-model scenes. Omit unavailable files and unknown measurements.
+This creates `assets/props/winter-lamp/` and refreshes only the lowpoly branch's `catalog.jsonl`. No original is moved. For a mixed batch, split by style, repeat once per selected model on that branch and use a shared tag for the set. Isolate each source, export and preview from multi-model scenes. Omit unavailable files and unknown measurements.
 
 ## Choose a stable home
 
-Use lowercase English letters, digits and single internal hyphens for categories, IDs and tags. IDs must be unique across categories. Prefer a descriptive ID like `snow-pine-small`. Keep versions in Git.
+Use lowercase English letters, digits and single internal hyphens for categories, IDs and tags. IDs must be unique across categories within a style. Prefer a descriptive ID like `snow-pine-small`. Keep versions in Git.
 
 | Category | Examples |
 | --- | --- |
@@ -28,7 +36,7 @@ Use lowercase English letters, digits and single internal hyphens for categories
 | `characters` | People, animals, creatures |
 | `vehicles` | Carts, boats, vehicles |
 
-Reuse an existing category when it fits. Create a new descriptive category for a genuinely different kind of model. Put theme, material, style, season and collection in tags.
+Reuse an existing category when it fits. Create a new descriptive category for a genuinely different kind of model. Put theme, material, season and collection in tags.
 
 ## Package contents
 
@@ -46,7 +54,7 @@ Each file must be regular, nonempty and smaller than 100 MiB. Keep symlinks, hid
 
 ## Manifest and revisions
 
-- Required fields are `id`, `category`, positive integer `revision`, English `name`, English `summary` (up to 160 characters), distinct `tags`, `verification` and `files`. The latter maps `source`, `export` and `preview` to relative filenames and `textures` to a list. Omit absent roles.
+- Required fields are `style`, `id`, `category`, positive integer `revision`, English `name`, English `summary` (up to 160 characters), distinct `tags`, `verification` and `files`. The latter maps `source`, `export` and `preview` to relative filenames and `textures` to a list. Omit absent roles.
 - Set `--verification` to the furthest actual check. Use `unverified` by default, `local` for a local reopen or round trip, `studio` for an inspected Studio import or `play` for a Play test.
 - Optional fields are `size_studs` (`--size X Y Z`, Y up), `pivot`, `collision`, `origin` (provenance and usage limits) and `notes` (orientation, dependencies, setup or limitations). Use concise English text. Document known restrictions with `--origin`.
-- For an approved update, replace only the intended files in place. Keep ID and category, edit the manifest, increase `revision` by one and reassess verification. Run `python3 tools/assets.py index`. Never hand-edit the catalog. Follow [AGENTS.md](../AGENTS.md) before committing.
+- For an approved update, replace only the intended files in place. Keep style, ID and category, edit the manifest, increase `revision` by one and reassess verification. Run `python3 tools/assets.py index`. Never hand-edit the catalog. Follow [AGENTS.md](../AGENTS.md) before committing.

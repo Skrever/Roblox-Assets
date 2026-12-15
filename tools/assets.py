@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and query the Roblox asset catalog locally. No network or Git writes."""
+"""Build a style catalog or query the style branches. Never commits or pushes."""
 
 import argparse
 import json
@@ -15,6 +15,8 @@ from parts import unique_keys, validate_model
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 INDEX = ROOT / "catalog.jsonl"
+MARKER = ROOT / "STYLE"
+STYLES = ("studs", "lowpoly", "real")
 FORMATS = ("glb", "fbx", "rbxm", "rbxmx", "parts.json")
 PREVIEWS = ("png", "jpg", "webp")
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
@@ -54,13 +56,28 @@ def encode(data, *, pretty=False):
                       separators=None if pretty else (",", ":")) + "\n"
 
 
-def validate(folder, category, key):
+def checkout_style():
+    style = None
+    if MARKER.exists() or MARKER.is_symlink():
+        file_ok(MARKER)
+        style = MARKER.read_text(encoding="utf-8").strip()
+        require(style in STYLES, f"Unknown STYLE: {style!r}")
+    if (ROOT / ".git").exists():
+        branch = git("branch", "--show-current").strip()
+        if branch in STYLES or branch == "main":
+            expected = None if branch == "main" else branch
+            require(style == expected, f"Branch {branch} disagrees with STYLE ({style!r})")
+    return style
+
+
+def validate(folder, category, key, style):
     meta = read_json(folder / "asset.json")
-    required = {"id", "category", "revision", "name", "summary", "tags", "verification", "files"}
+    required = {"style", "id", "category", "revision", "name", "summary", "tags", "verification", "files"}
     optional = {"size_studs", *FIELDS}
     require(isinstance(meta, dict) and required <= meta.keys() <= required | optional,
             "Check the required and optional keys in assets/README.md")
     require(meta["id"] == key and meta["category"] == category, "ID or category differs from folder")
+    require(meta["style"] == style, f"Expected style {style}")
     require(type(meta["revision"]) is int and meta["revision"] > 0, "Invalid revision")
     require(meta["verification"] in CHECKS, f"Expected verification in {CHECKS}")
     for field in FIELDS:
@@ -103,7 +120,7 @@ def validate(folder, category, key):
     return meta
 
 
-def scan():
+def scan(style):
     if (ROOT / ".git").exists():
         require(not any(row.startswith("S ") for row in git("ls-files", "-t", "--", "assets").splitlines()),
                 "Incomplete asset tree. Use a full checkout to build or check the catalog.")
@@ -113,6 +130,7 @@ def scan():
         if group.name == "README.md":
             file_ok(group)
             continue
+        require(style, "Model packages belong on a style branch")
         folder_ok(group)
         category = slug(group.name)
         for folder in sorted(group.iterdir()):
@@ -120,7 +138,7 @@ def scan():
             key = slug(folder.name)
             require(key not in records, f"Duplicate ID: {key}")
             try:
-                records[key] = validate(folder, category, key)
+                records[key] = validate(folder, category, key, style)
             except ValueError as exc:
                 raise ValueError(f"{category}/{key}: {exc}") from exc
     return records
@@ -129,7 +147,7 @@ def scan():
 def catalog(records):
     for key in sorted(records):
         meta = records[key]
-        row = {k: meta[k] for k in ("id", "category", "name", "summary", "tags", "verification")}
+        row = {k: meta[k] for k in ("style", "id", "category", "name", "summary", "tags", "verification")}
         row["path"] = f'assets/{meta["category"]}/{key}'
         row["file"] = meta["files"].get("export", "source.blend")
         yield encode(row)
@@ -149,9 +167,9 @@ def check_catalog(records):
             "Stale catalog. Run python3 tools/assets.py index")
 
 
-def add(args):
+def add(args, style):
     category, key = slug(args.category), slug(args.id)
-    records = scan()
+    records = scan(style)
     check_catalog(records)
     require(key not in records, f"ID already exists: {key}")
     target = ASSETS / category / key
@@ -174,7 +192,7 @@ def add(args):
             files["textures"].append(dest)
             inputs[dest] = path
 
-    meta = dict(id=key, category=category, revision=1, tags=args.tags,
+    meta = dict(style=style, id=key, category=category, revision=1, tags=args.tags,
                 verification=args.verification, files=files)
     meta.update({field: getattr(args, field) for field in FIELDS if getattr(args, field) is not None})
     if args.size:
@@ -188,7 +206,7 @@ def add(args):
             dest.parent.mkdir(exist_ok=True)
             shutil.copyfile(src, dest)
         (package / "asset.json").write_text(encode(meta, pretty=True), encoding="utf-8")
-        records[key] = validate(package, category, key)
+        records[key] = validate(package, category, key, style)
         target.parent.mkdir(exist_ok=True)
         package.rename(target)
     write_catalog(records)
@@ -196,11 +214,12 @@ def add(args):
 
 
 def git(*args):
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True)
+    return subprocess.check_output(["git", *args], cwd=ROOT, encoding="utf-8")
 
 
-def check_staged(records, approved):
+def check_staged(records, approved, style):
     """Match the exact staged batch to the validated working copy."""
+    require(git("show", "HEAD:STYLE").strip() == style, "STYLE must match the base commit")
     permitted = {INDEX.name}
     for key in approved:
         require(key in records, f"Unknown ID: {key}")
@@ -228,31 +247,64 @@ def check_staged(records, approved):
             require(records[key]["revision"] == 1, f"New asset {key} must start at revision 1")
 
 
-def query(args):
-    require(INDEX.is_file() and not INDEX.is_symlink(), "Missing or linked catalog")
+def catalog_lines(style, local):
+    """Use the working catalog locally and a single immutable commit elsewhere."""
+    if style == local:
+        require(INDEX.is_file() and not INDEX.is_symlink(), "Missing or linked catalog")
+        with INDEX.open(encoding="utf-8") as lines:
+            for line in lines:
+                yield None, line
+        return
+    ref = f"refs/remotes/origin/{style}"
+    try:
+        commit = git("rev-parse", "--verify", ref).strip()
+        require(git("show", f"{commit}:STYLE").strip() == style, f"Wrong STYLE on {ref}")
+        for line in git("show", f"{commit}:catalog.jsonl").splitlines():
+            yield commit, line
+    except subprocess.CalledProcessError:
+        raise ValueError(f"Cannot read origin/{style}. Fetch the style branches first.") from None
+
+
+def show_manifest(item, commit):
+    key, category = slug(item["id"]), slug(item["category"])
+    folder = ASSETS / category / key
+    if commit:
+        meta = json.loads(git("show", f"{commit}:assets/{category}/{key}/asset.json"),
+                          object_pairs_hook=unique_keys)
+    else:
+        for parent in (ASSETS, folder.parent, folder):
+            folder_ok(parent)
+        meta = read_json(folder / "asset.json")
+    require(all(meta.get(k) == item[k] for k in ("style", "category", "id")),
+            "Catalog and manifest disagree")
+    print(encode(meta, pretty=True), end="")
+
+
+def query(args, local):
+    selection = args.style or local
+    if args.command == "show":
+        require(selection in STYLES, "Select a model with show ID --style studs|lowpoly|real")
+    styles = STYLES if selection in (None, "all") else (selection,)
     count = 0
-    with INDEX.open(encoding="utf-8") as lines:
-        for line in lines:
-            item = json.loads(line)
+    for style in styles:
+        for commit, line in catalog_lines(style, local):
+            item = json.loads(line, object_pairs_hook=unique_keys)
+            require(item.get("style") == style, f"Unexpected style in {style} catalog")
             if args.command == "show":
                 if item["id"] == args.id:
-                    key, category = slug(item["id"]), slug(item["category"])
-                    folder = ASSETS / category / key
-                    for parent in (ASSETS, folder.parent, folder):
-                        folder_ok(parent)
-                    print(encode(read_json(folder / "asset.json"), pretty=True), end="")
+                    show_manifest(item, commit)
                     return
             else:
-                terms = " ".join([item["name"], item["summary"], item["path"], item["file"],
+                terms = " ".join([style, item["name"], item["summary"], item["path"], item["file"],
                                   item["verification"], *item["tags"]]).casefold()
                 if not all(term.casefold() in terms for term in args.terms):
                     continue
-                print(line, end="")
+                print(line.rstrip())
                 count += 1
                 if count == args.limit:
-                    break
+                    return
     if args.command == "show":
-        raise ValueError(f"Unknown ID: {args.id}")
+        raise ValueError(f"Unknown ID: {selection}/{args.id}")
 
 
 def main():
@@ -273,27 +325,34 @@ def main():
     search = commands.add_parser("find", help="Print matching catalog lines")
     search.add_argument("terms", nargs="*")
     search.add_argument("--limit", type=int, default=10)
-    commands.add_parser("show", help="Print one manifest").add_argument("id")
+    search.add_argument("--style", choices=(*STYLES, "all"),
+                        help="Default: all on main, current style on a style branch")
+    show = commands.add_parser("show", help="Print one manifest")
+    show.add_argument("id")
+    show.add_argument("--style", choices=STYLES, help="Required on main")
     commands.add_parser("index", help="Validate packages and regenerate catalog.jsonl")
     check = commands.add_parser("check", help="Validate without changing files")
     check.add_argument("--staged", nargs="+", metavar="ID", help="Verify staged scope and revisions")
     args = parser.parse_args()
     try:
+        style = checkout_style()
+        if args.command in ("add", "index") or getattr(args, "staged", None):
+            require(style, "Choose a style checkout first: studs, lowpoly or real")
         if args.command == "add":
-            add(args)
+            add(args, style)
         elif args.command in ("find", "show"):
             if args.command == "find":
                 require(args.limit > 0, "Limit must be positive")
-            query(args)
+            query(args, style)
         else:
-            records = scan()
+            records = scan(style)
             if args.command == "index":
                 write_catalog(records)
             else:
                 check_catalog(records)
                 if args.staged:
-                    check_staged(records, set(args.staged))
-            print(f"{len(records)} assets, catalog OK")
+                    check_staged(records, set(args.staged), style)
+            print(f"{style or 'main'}: {len(records)} assets, catalog OK")
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         parser.exit(1, f"Error: {exc}\n")
 

@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+*.tmp
+.env
+.env.*
+/work/

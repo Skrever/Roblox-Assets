@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-aurora-forge",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "forge-beat"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Aurora Forge",
+  "summary": "Aurora Forge companion with a rig and forge beat animation."
+}

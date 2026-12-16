@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-eggdrop",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "first-flight"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Eggdrop",
+  "summary": "Eggdrop companion with a rig and first flight animation."
+}

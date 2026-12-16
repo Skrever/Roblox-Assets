@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-honey-sundae",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "honey-float"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Honey Sundae",
+  "summary": "Honey Sundae companion with a rig and honey float animation."
+}

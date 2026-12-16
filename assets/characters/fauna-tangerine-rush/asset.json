@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-tangerine-rush",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "fox-sprint"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Tangerine Rush",
+  "summary": "Tangerine Rush companion with a rig and fox sprint animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-jelly-monarch",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "jelly-squish"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Jelly Monarch",
+  "summary": "Jelly Monarch companion with a rig and jelly squish animation."
+}

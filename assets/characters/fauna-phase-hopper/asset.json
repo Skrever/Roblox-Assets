@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-phase-hopper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "portal-hops"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Phase Hopper",
+  "summary": "Phase Hopper companion with a rig and portal hops animation."
+}

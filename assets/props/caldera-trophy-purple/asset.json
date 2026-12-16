@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-trophy-purple",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "trophypurple"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Trophy Purple",
+  "summary": "Trophy Purple from the volcanic island world kit."
+}

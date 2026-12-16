@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-star-pilots",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "space-patrol"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Star Pilots",
+  "summary": "Star Pilots companion with a rig and space patrol animation."
+}

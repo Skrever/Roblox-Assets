@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-stone-hammer",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "hammer",
+    "stone"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Stone Hammer",
+  "summary": "Stone Hammer from the volcanic island world kit."
+}

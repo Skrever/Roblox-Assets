@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-guard",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "fortress",
+    "guard"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Guard",
+  "summary": "Guard from the volcanic island world kit."
+}

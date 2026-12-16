@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-flower-pink",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "flowerpink"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Flower Pink",
+  "summary": "Flower Pink from the volcanic island world kit."
+}

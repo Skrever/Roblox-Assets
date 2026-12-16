@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-citrus-sprite",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "citrus-twitch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Citrus Sprite",
+  "summary": "Citrus Sprite companion with a rig and citrus twitch animation."
+}

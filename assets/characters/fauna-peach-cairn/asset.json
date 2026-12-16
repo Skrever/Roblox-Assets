@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-peach-cairn",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "petal-hello"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Peach Cairn",
+  "summary": "Peach Cairn companion with a rig and petal hello animation."
+}

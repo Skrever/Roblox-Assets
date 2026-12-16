@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-ash-sovereign",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "ash-command"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Ash Sovereign",
+  "summary": "Ash Sovereign companion with a rig and ash command animation."
+}

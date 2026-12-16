@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-comet-hound",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "comet-run"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Comet Hound",
+  "summary": "Comet Hound companion with a rig and comet run animation."
+}

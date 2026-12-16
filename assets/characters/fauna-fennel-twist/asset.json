@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-fennel-twist",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "fennel-sway"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Fennel Twist",
+  "summary": "Fennel Twist companion with a rig and fennel sway animation."
+}

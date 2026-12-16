@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-coin-purple",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "coinpurple"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Coin Purple",
+  "summary": "Coin Purple from the volcanic island world kit."
+}

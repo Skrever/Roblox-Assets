@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-hazelnut",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "bear-yawn"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Hazelnut",
+  "summary": "Hazelnut companion with a rig and bear yawn animation."
+}

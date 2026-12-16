@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-clover-gremlin",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "lucky-wave"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Clover Gremlin",
+  "summary": "Clover Gremlin companion with a rig and lucky wave animation."
+}

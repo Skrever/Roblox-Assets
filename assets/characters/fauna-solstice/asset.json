@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-solstice",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "sunrise-lift"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Solstice",
+  "summary": "Solstice companion with a rig and sunrise lift animation."
+}

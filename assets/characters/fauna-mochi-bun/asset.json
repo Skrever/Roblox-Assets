@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-mochi-bun",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "mochi-bounce"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Mochi Bun",
+  "summary": "Mochi Bun companion with a rig and mochi bounce animation."
+}

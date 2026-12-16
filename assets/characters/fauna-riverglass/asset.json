@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-riverglass",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "ripple-chorus"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Riverglass",
+  "summary": "Riverglass companion with a rig and ripple chorus animation."
+}

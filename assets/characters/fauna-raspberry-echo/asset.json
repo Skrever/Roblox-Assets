@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-raspberry-echo",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "sonic-chirp"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Raspberry Echo",
+  "summary": "Raspberry Echo companion with a rig and sonic chirp animation."
+}

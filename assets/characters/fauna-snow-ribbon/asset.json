@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-snow-ribbon",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "snow-slalom"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Snow Ribbon",
+  "summary": "Snow Ribbon companion with a rig and snow slalom animation."
+}

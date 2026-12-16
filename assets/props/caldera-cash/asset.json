@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-cash",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "island",
+    "cash"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Cash",
+  "summary": "Cash from the volcanic island world kit."
+}

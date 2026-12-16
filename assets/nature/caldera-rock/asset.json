@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-rock",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "rock"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Rock",
+  "summary": "Rock from the volcanic island world kit."
+}

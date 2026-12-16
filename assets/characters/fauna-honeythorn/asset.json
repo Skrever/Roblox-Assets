@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-honeythorn",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "cactus-greeting"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Honeythorn",
+  "summary": "Honeythorn companion with a rig and cactus greeting animation."
+}

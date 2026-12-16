@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-gala-drummer",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "festival-beat"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Gala Drummer",
+  "summary": "Gala Drummer companion with a rig and festival beat animation."
+}

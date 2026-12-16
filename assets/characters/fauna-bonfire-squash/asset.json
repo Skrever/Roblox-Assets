@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-bonfire-squash",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "pumpkin-leap"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Bonfire Squash",
+  "summary": "Bonfire Squash companion with a rig and pumpkin leap animation."
+}

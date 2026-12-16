@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-duskling",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "twilight-bank"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Duskling",
+  "summary": "Duskling companion with a rig and twilight bank animation."
+}

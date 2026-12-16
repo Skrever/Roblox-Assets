@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-campfire-tail",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "twin-tail-flourish"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Campfire Tail",
+  "summary": "Campfire Tail companion with a rig and twin tail flourish animation."
+}

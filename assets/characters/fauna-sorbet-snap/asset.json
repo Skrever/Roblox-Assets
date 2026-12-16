@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-sorbet-snap",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "one-two-pinch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Sorbet Snap",
+  "summary": "Sorbet Snap companion with a rig and one two pinch animation."
+}

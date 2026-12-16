@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-maple-sparks",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "maple-gust"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Maple Sparks",
+  "summary": "Maple Sparks companion with a rig and maple gust animation."
+}

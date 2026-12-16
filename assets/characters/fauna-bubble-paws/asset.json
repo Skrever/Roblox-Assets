@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-bubble-paws",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "bubble-bat"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Bubble Paws",
+  "summary": "Bubble Paws companion with a rig and bubble bat animation."
+}

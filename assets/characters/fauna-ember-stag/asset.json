@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-ember-stag",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "stag-challenge"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Ember Stag",
+  "summary": "Ember Stag companion with a rig and stag challenge animation."
+}

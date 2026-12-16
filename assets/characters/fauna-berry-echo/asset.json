@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-berry-echo",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "echo-flutter"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Berry Echo",
+  "summary": "Berry Echo companion with a rig and echo flutter animation."
+}

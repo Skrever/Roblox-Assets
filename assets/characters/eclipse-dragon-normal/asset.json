@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "eclipse-dragon-normal",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "normal",
+    "mythic",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Eclipse Dragon Normal",
+  "summary": "Eclipse Dragon Normal with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

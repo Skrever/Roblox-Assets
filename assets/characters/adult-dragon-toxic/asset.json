@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "adult-dragon-toxic",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "adult",
+    "toxic",
+    "dragon",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Adult Dragon Toxic",
+  "summary": "Adult Dragon Toxic with a skeletal rig and packed color map."
+}

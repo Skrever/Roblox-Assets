@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-glitch-altar",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "altar",
+    "glitch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Glitch Altar",
+  "summary": "Glitch Altar from the volcanic island world kit."
+}

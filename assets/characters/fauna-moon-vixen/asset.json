@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-moon-vixen",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "lunar-fan"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Moon Vixen",
+  "summary": "Moon Vixen companion with a rig and lunar fan animation."
+}

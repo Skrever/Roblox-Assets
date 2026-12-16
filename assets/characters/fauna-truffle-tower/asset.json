@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-truffle-tower",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "cherry-dip"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Truffle Tower",
+  "summary": "Truffle Tower companion with a rig and cherry dip animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-blue-geode",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "crystal-glide"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Blue Geode",
+  "summary": "Blue Geode companion with a rig and crystal glide animation."
+}

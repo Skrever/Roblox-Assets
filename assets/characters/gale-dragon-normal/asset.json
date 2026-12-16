@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "gale-dragon-normal",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "normal",
+    "uncommon",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Gale Dragon Normal",
+  "summary": "Gale Dragon Normal with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

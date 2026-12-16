@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-coin-black",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "coinblack"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Coin Black",
+  "summary": "Coin Black from the volcanic island world kit."
+}

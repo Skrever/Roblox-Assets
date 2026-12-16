@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-dusk-piper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "beak-tap"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Dusk Piper",
+  "summary": "Dusk Piper companion with a rig and beak tap animation."
+}

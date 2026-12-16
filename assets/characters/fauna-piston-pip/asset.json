@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-piston-pip",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "piston-check"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Piston Pip",
+  "summary": "Piston Pip companion with a rig and piston check animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-module-nine",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "module-reboot"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Module Nine",
+  "summary": "Module Nine companion with a rig and module reboot animation."
+}

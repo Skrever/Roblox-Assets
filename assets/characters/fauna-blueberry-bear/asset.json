@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-blueberry-bear",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "blueberry-hug"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Blueberry Bear",
+  "summary": "Blueberry Bear companion with a rig and blueberry hug animation."
+}

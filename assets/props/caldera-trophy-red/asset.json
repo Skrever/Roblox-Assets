@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-trophy-red",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "trophyred"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Trophy Red",
+  "summary": "Trophy Red from the volcanic island world kit."
+}

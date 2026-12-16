@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-bramble-truffle",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "tusky-trot"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Bramble Truffle",
+  "summary": "Bramble Truffle companion with a rig and tusky trot animation."
+}

@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-copper-hammer",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "hammer",
+    "copper"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Copper Hammer",
+  "summary": "Copper Hammer from the volcanic island world kit."
+}

@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-console",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nest",
+    "console"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Console",
+  "summary": "Console from the volcanic island world kit."
+}

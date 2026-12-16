@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-wins",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "island",
+    "wins"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Wins",
+  "summary": "Wins from the volcanic island world kit."
+}

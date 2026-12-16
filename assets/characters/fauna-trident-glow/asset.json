@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-trident-glow",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "trident-call"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Trident Glow",
+  "summary": "Trident Glow companion with a rig and trident call animation."
+}

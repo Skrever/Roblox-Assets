@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-moon-quill",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "moon-dive"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Moon Quill",
+  "summary": "Moon Quill companion with a rig and moon dive animation."
+}

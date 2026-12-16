@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-lava-rock-stage-3",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "rock",
+    "b3"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Lava Rock Stage 3",
+  "summary": "Lava Rock Stage 3 from the volcanic island world kit."
+}

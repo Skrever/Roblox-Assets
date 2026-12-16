@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-morel-coil",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "mushroom-lull"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Morel Coil",
+  "summary": "Morel Coil companion with a rig and mushroom lull animation."
+}

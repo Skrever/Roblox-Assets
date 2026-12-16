@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-butterscotch",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "happy-paw"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Butterscotch",
+  "summary": "Butterscotch companion with a rig and happy paw animation."
+}

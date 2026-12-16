@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "cobalt-dragon-toxic",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "toxic",
+    "rare",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Cobalt Dragon Toxic",
+  "summary": "Cobalt Dragon Toxic with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

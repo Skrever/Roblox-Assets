@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "bastion-dragon-normal",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "normal",
+    "rare",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Bastion Dragon Normal",
+  "summary": "Bastion Dragon Normal with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

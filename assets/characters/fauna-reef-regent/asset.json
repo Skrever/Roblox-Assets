@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-reef-regent",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "reef-salute"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Reef Regent",
+  "summary": "Reef Regent companion with a rig and reef salute animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-dandelion-dino",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "dandelion-sneeze"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Dandelion Dino",
+  "summary": "Dandelion Dino companion with a rig and dandelion sneeze animation."
+}

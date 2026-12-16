@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-confetti-bells",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "birthday-bounce"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Confetti Bells",
+  "summary": "Confetti Bells companion with a rig and birthday bounce animation."
+}

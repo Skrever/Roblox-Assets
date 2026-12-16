@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-trophy-green",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "trophygreen"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Trophy Green",
+  "summary": "Trophy Green from the volcanic island world kit."
+}

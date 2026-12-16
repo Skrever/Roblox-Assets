@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-lemon-sail",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "citrus-drift"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Lemon Sail",
+  "summary": "Lemon Sail companion with a rig and citrus drift animation."
+}

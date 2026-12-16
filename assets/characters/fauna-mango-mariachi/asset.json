@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-mango-mariachi",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "sombrero-tip"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Mango Mariachi",
+  "summary": "Mango Mariachi companion with a rig and sombrero tip animation."
+}

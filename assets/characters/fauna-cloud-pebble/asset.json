@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-cloud-pebble",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "cloud-rise"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Cloud Pebble",
+  "summary": "Cloud Pebble companion with a rig and cloud rise animation."
+}

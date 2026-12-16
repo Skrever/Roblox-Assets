@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "ironpine-dragon-shiny",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "shiny",
+    "epic",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Ironpine Dragon Shiny",
+  "summary": "Ironpine Dragon Shiny with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

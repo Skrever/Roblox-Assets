@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-mossback",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "pebble-stomp"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Mossback",
+  "summary": "Mossback companion with a rig and pebble stomp animation."
+}

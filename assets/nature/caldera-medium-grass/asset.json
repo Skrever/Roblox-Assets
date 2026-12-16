@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-medium-grass",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "mediumgrass"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Medium Grass",
+  "summary": "Medium Grass from the volcanic island world kit."
+}

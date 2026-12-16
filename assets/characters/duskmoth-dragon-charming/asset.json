@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "duskmoth-dragon-charming",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "charming",
+    "common",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Duskmoth Dragon Charming",
+  "summary": "Duskmoth Dragon Charming with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

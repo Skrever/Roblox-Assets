@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-char",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "char"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Char",
+  "summary": "Char from the volcanic island world kit."
+}

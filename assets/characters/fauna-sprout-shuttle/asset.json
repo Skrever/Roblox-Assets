@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-sprout-shuttle",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "saucer-skip"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Sprout Shuttle",
+  "summary": "Sprout Shuttle companion with a rig and saucer skip animation."
+}

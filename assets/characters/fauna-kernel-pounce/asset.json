@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-kernel-pounce",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "pop-pop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Kernel Pounce",
+  "summary": "Kernel Pounce companion with a rig and pop pop animation."
+}

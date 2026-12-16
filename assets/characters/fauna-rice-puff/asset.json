@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-rice-puff",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "morning-stretch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Rice Puff",
+  "summary": "Rice Puff companion with a rig and morning stretch animation."
+}

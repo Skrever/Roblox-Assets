@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-furnace",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "forge",
+    "furnace"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Furnace",
+  "summary": "Furnace from the volcanic island world kit."
+}

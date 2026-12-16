@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-thistle-charm",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "witch-tip"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Thistle Charm",
+  "summary": "Thistle Charm companion with a rig and witch tip animation."
+}

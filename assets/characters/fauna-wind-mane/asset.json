@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-wind-mane",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "wind-gallop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Wind Mane",
+  "summary": "Wind Mane companion with a rig and wind gallop animation."
+}

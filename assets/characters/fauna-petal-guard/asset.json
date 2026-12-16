@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-petal-guard",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "garden-guardian"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Petal Guard",
+  "summary": "Petal Guard companion with a rig and garden guardian animation."
+}

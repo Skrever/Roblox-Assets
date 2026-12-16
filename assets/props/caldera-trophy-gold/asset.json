@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-trophy-gold",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "trophygold"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Trophy Gold",
+  "summary": "Trophy Gold from the volcanic island world kit."
+}

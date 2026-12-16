@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-path",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "island",
+    "path"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Path",
+  "summary": "Path from the volcanic island world kit."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-wax-drop",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "wax-zigzag"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Wax Drop",
+  "summary": "Wax Drop companion with a rig and wax zigzag animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-solar-cub",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "cub-roar"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Solar Cub",
+  "summary": "Solar Cub companion with a rig and cub roar animation."
+}

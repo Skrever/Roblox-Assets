@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-rosette-fae",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "pixie-curtsy"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Rosette Fae",
+  "summary": "Rosette Fae companion with a rig and pixie curtsy animation."
+}

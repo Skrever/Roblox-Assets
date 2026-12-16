@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-lotus-biscuit",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "flower-sniff"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Lotus Biscuit",
+  "summary": "Lotus Biscuit companion with a rig and flower sniff animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-sunfish-racer",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "sunfish-carve"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Sunfish Racer",
+  "summary": "Sunfish Racer companion with a rig and sunfish carve animation."
+}

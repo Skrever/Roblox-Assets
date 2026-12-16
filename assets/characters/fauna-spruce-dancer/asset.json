@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-spruce-dancer",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "forest-step"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Spruce Dancer",
+  "summary": "Spruce Dancer companion with a rig and forest step animation."
+}

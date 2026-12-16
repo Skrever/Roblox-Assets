@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-ember-trio",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "threefold-growl"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Ember Trio",
+  "summary": "Ember Trio companion with a rig and threefold growl animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-quartz-paws",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "prism-paw"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Quartz Paws",
+  "summary": "Quartz Paws companion with a rig and prism paw animation."
+}

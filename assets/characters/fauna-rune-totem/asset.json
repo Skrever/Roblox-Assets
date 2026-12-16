@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-rune-totem",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "rune-charge"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Rune Totem",
+  "summary": "Rune Totem companion with a rig and rune charge animation."
+}

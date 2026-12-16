@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-biscuit-boots",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "biscuit-march"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Biscuit Boots",
+  "summary": "Biscuit Boots companion with a rig and biscuit march animation."
+}

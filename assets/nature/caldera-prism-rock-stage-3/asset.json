@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-prism-rock-stage-3",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "rock",
+    "e3"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Prism Rock Stage 3",
+  "summary": "Prism Rock Stage 3 from the volcanic island world kit."
+}

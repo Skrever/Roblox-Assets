@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "cinder-dragon-angry",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "angry",
+    "uncommon",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Cinder Dragon Angry",
+  "summary": "Cinder Dragon Angry with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-time",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "island",
+    "time"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Time",
+  "summary": "Time from the volcanic island world kit."
+}

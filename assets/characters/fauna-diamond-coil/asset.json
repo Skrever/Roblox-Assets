@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-diamond-coil",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "diamond-spiral"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Diamond Coil",
+  "summary": "Diamond Coil companion with a rig and diamond spiral animation."
+}

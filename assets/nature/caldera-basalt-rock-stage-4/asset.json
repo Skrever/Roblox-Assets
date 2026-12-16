@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-basalt-rock-stage-4",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "rock",
+    "a4"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Basalt Rock Stage 4",
+  "summary": "Basalt Rock Stage 4 from the volcanic island world kit."
+}

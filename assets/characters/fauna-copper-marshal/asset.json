@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-copper-marshal",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "ant-parade"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Copper Marshal",
+  "summary": "Copper Marshal companion with a rig and ant parade animation."
+}

@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-solar-core-rock-stage-2",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "rock",
+    "d2"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Solar Core Rock Stage 2",
+  "summary": "Solar Core Rock Stage 2 from the volcanic island world kit."
+}

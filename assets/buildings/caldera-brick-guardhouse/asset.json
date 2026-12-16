@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-brick-guardhouse",
+  "category": "buildings",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "fortress",
+    "brickguardhouse"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Brick Guardhouse",
+  "summary": "Brick Guardhouse from the volcanic island world kit."
+}

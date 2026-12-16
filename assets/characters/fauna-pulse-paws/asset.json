@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-pulse-paws",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "audio-check"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Pulse Paws",
+  "summary": "Pulse Paws companion with a rig and audio check animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-waterlily",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "lily-unfurl"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Waterlily",
+  "summary": "Waterlily companion with a rig and lily unfurl animation."
+}

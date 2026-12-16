@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-geode",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "geode"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Geode",
+  "summary": "Geode from the volcanic island world kit."
+}

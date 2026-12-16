@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-honeysong",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "honey-waltz"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Honeysong",
+  "summary": "Honeysong companion with a rig and honey waltz animation."
+}

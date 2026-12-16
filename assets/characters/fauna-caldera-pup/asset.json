@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-caldera-pup",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "flare-howl"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Caldera Pup",
+  "summary": "Caldera Pup companion with a rig and flare howl animation."
+}

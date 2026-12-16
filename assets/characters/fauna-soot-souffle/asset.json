@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-soot-souffle",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "woolly-doze"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Soot Souffle",
+  "summary": "Soot Souffle companion with a rig and woolly doze animation."
+}

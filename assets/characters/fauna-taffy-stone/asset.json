@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-taffy-stone",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "taffy-shake"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Taffy Stone",
+  "summary": "Taffy Stone companion with a rig and taffy shake animation."
+}

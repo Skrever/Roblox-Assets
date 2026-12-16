@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-flux-lynx",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "headphone-beat"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Flux Lynx",
+  "summary": "Flux Lynx companion with a rig and headphone beat animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-valentine-tide",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "heart-bloom"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Valentine Tide",
+  "summary": "Valentine Tide companion with a rig and heart bloom animation."
+}

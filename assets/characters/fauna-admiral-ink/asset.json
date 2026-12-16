@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-admiral-ink",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "tentacle-ripple"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Admiral Ink",
+  "summary": "Admiral Ink companion with a rig and tentacle ripple animation."
+}

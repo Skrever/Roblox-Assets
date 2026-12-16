@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-cloudbell",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "starlight-canter"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Cloudbell",
+  "summary": "Cloudbell companion with a rig and starlight canter animation."
+}

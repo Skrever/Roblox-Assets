@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-fig-merchant",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "trail-march"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Fig Merchant",
+  "summary": "Fig Merchant companion with a rig and trail march animation."
+}

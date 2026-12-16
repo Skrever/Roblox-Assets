@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-glacier-seal",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "fluke-roll"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Glacier Seal",
+  "summary": "Glacier Seal companion with a rig and fluke roll animation."
+}

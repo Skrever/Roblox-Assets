@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-small-grass",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "smallgrass"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Small Grass",
+  "summary": "Small Grass from the volcanic island world kit."
+}

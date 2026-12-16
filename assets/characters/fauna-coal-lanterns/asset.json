@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-coal-lanterns",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "ember-watch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Coal Lanterns",
+  "summary": "Coal Lanterns companion with a rig and ember watch animation."
+}

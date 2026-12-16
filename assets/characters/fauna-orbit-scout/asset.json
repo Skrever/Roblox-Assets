@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-orbit-scout",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "moon-chase"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Orbit Scout",
+  "summary": "Orbit Scout companion with a rig and moon chase animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-sewn-wish",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "ribbon-sweep"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Sewn Wish",
+  "summary": "Sewn Wish companion with a rig and ribbon sweep animation."
+}

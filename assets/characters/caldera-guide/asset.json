@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-guide",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "fortress",
+    "guide"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Guide",
+  "summary": "Guide from the volcanic island world kit."
+}

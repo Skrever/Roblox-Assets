@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-lime-squall",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "storm-surge"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Lime Squall",
+  "summary": "Lime Squall companion with a rig and storm surge animation."
+}

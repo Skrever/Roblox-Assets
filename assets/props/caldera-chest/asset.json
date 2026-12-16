@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-chest",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "forge",
+    "chest"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Chest",
+  "summary": "Chest from the volcanic island world kit."
+}

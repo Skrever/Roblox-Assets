@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-dawn-hopper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "wing-hop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Dawn Hopper",
+  "summary": "Dawn Hopper companion with a rig and wing hop animation."
+}

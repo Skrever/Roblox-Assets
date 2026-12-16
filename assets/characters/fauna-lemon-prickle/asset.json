@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-lemon-prickle",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "puffer-surprise"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Lemon Prickle",
+  "summary": "Lemon Prickle companion with a rig and puffer surprise animation."
+}

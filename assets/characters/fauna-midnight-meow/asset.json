@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-midnight-meow",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "moonlit-prowl"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Midnight Meow",
+  "summary": "Midnight Meow companion with a rig and moonlit prowl animation."
+}

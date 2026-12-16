@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-tidal-kite",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "kite-swoop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Tidal Kite",
+  "summary": "Tidal Kite companion with a rig and kite swoop animation."
+}

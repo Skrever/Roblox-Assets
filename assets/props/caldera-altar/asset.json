@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-altar",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "altar"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Altar",
+  "summary": "Altar from the volcanic island world kit."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-stargazer-ox",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "orbit-charge"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Stargazer Ox",
+  "summary": "Stargazer Ox companion with a rig and orbit charge animation."
+}

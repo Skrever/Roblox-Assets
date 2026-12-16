@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-peach-gallop",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "peach-trot"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Peach Gallop",
+  "summary": "Peach Gallop companion with a rig and peach trot animation."
+}

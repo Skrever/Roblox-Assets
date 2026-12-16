@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-obsidian-rock-stage-4",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "rock",
+    "c4"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Obsidian Rock Stage 4",
+  "summary": "Obsidian Rock Stage 4 from the volcanic island world kit."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-duskwatch",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "silent-hunt"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Duskwatch",
+  "summary": "Duskwatch companion with a rig and silent hunt animation."
+}

@@ -1,0 +1,22 @@
+{
+  "style": "lowpoly",
+  "id": "geode-dragon-angry",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "dragon",
+    "angry",
+    "epic",
+    "rigged",
+    "animated"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Geode Dragon Angry",
+  "summary": "Geode Dragon Angry with a 48-bone rig and five animation clips in the Blender source.",
+  "notes": "GLB contains the rig and skin. Open the Blender source for the five NLA clips."
+}

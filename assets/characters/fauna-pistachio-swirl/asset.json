@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-pistachio-swirl",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "pistachio-twist"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Pistachio Swirl",
+  "summary": "Pistachio Swirl companion with a rig and pistachio twist animation."
+}

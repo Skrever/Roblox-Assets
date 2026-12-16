@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-amethyst-drift",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "amethyst-bank"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Amethyst Drift",
+  "summary": "Amethyst Drift companion with a rig and amethyst bank animation."
+}

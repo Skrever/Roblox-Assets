@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-dewdrop-fawn",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "fawn-listen"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Dewdrop Fawn",
+  "summary": "Dewdrop Fawn companion with a rig and fawn listen animation."
+}

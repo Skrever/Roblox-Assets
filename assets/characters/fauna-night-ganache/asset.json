@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-night-ganache",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "candle-tremble"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Night Ganache",
+  "summary": "Night Ganache companion with a rig and candle tremble animation."
+}

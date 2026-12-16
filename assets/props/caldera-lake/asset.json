@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-lake",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "island",
+    "lake"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Lake",
+  "summary": "Lake from the volcanic island world kit."
+}

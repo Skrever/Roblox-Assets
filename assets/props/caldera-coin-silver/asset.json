@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-coin-silver",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "reward",
+    "coinsilver"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Coin Silver",
+  "summary": "Coin Silver from the volcanic island world kit."
+}

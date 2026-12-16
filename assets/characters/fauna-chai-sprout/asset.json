@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-chai-sprout",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "tea-leaves"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Chai Sprout",
+  "summary": "Chai Sprout companion with a rig and tea leaves animation."
+}

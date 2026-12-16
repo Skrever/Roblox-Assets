@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-byte-briar",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "signal-relay"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Byte Briar",
+  "summary": "Byte Briar companion with a rig and signal relay animation."
+}

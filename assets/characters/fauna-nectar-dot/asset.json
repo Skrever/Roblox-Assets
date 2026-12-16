@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-nectar-dot",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "nectar-dash"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Nectar Dot",
+  "summary": "Nectar Dot companion with a rig and nectar dash animation."
+}

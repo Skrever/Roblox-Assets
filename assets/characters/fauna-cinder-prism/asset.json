@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-cinder-prism",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "magma-fists"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Cinder Prism",
+  "summary": "Cinder Prism companion with a rig and magma fists animation."
+}

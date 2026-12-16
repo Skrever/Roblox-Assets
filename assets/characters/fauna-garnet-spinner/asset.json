@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-garnet-spinner",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "silk-tension"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Garnet Spinner",
+  "summary": "Garnet Spinner companion with a rig and silk tension animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-voltage-imp",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "static-spark"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Voltage Imp",
+  "summary": "Voltage Imp companion with a rig and static spark animation."
+}

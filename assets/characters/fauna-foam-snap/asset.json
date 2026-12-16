@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-foam-snap",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "foam-clap"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Foam Snap",
+  "summary": "Foam Snap companion with a rig and foam clap animation."
+}

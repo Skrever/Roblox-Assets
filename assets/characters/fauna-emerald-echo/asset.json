@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-emerald-echo",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "emerald-swing"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Emerald Echo",
+  "summary": "Emerald Echo companion with a rig and emerald swing animation."
+}

@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-lagoon-glider",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "lagoon-roll"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Lagoon Glider",
+  "summary": "Lagoon Glider companion with a rig and lagoon roll animation."
+}

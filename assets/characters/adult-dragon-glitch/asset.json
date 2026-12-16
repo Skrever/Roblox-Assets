@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "adult-dragon-glitch",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "adult",
+    "glitch",
+    "dragon",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Adult Dragon Glitch",
+  "summary": "Adult Dragon Glitch with a skeletal rig and packed color map."
+}

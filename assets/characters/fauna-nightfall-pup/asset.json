@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-nightfall-pup",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "moon-listen"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Nightfall Pup",
+  "summary": "Nightfall Pup companion with a rig and moon listen animation."
+}

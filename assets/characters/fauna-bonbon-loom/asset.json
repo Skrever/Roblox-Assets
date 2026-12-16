@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-bonbon-loom",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "cherry-jig"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Bonbon Loom",
+  "summary": "Bonbon Loom companion with a rig and cherry jig animation."
+}

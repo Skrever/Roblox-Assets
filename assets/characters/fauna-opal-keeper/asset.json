@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-opal-keeper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "royal-courtesy"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Opal Keeper",
+  "summary": "Opal Keeper companion with a rig and royal courtesy animation."
+}

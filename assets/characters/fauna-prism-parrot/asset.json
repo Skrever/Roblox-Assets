@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-prism-parrot",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "prism-flourish"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Prism Parrot",
+  "summary": "Prism Parrot companion with a rig and prism flourish animation."
+}

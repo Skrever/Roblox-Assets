@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-honeydew-drake",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "honey-bite"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Honeydew Drake",
+  "summary": "Honeydew Drake companion with a rig and honey bite animation."
+}

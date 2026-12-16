@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-reef-skipper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "reef-sprint"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Reef Skipper",
+  "summary": "Reef Skipper companion with a rig and reef sprint animation."
+}

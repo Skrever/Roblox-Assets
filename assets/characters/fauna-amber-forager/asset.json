@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-amber-forager",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "scent-trail"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Amber Forager",
+  "summary": "Amber Forager companion with a rig and scent trail animation."
+}

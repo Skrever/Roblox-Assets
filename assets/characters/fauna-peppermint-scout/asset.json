@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-peppermint-scout",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "mitten-wave"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Peppermint Scout",
+  "summary": "Peppermint Scout companion with a rig and mitten wave animation."
+}

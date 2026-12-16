@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-chestnut-sage",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "leaf-watch"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Chestnut Sage",
+  "summary": "Chestnut Sage companion with a rig and leaf watch animation."
+}

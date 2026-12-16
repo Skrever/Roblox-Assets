@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-orbit-courier",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "docking-scan"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Orbit Courier",
+  "summary": "Orbit Courier companion with a rig and docking scan animation."
+}

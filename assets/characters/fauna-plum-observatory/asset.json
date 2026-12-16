@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-plum-observatory",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "midnight-nod"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Plum Observatory",
+  "summary": "Plum Observatory companion with a rig and midnight nod animation."
+}

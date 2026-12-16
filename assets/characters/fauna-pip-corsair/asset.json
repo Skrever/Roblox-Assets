@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-pip-corsair",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "lucky-tumble"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Pip Corsair",
+  "summary": "Pip Corsair companion with a rig and lucky tumble animation."
+}

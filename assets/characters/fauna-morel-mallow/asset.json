@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-morel-mallow",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "mushroom-bob"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Morel Mallow",
+  "summary": "Morel Mallow companion with a rig and mushroom bob animation."
+}

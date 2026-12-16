@@ -1,0 +1,19 @@
+{
+  "style": "lowpoly",
+  "id": "fauna-compass-keeper",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "pocket-fauna",
+    "pet",
+    "animated",
+    "compass-sweep"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb"
+  },
+  "name": "Compass Keeper",
+  "summary": "Compass Keeper companion with a rig and compass sweep animation."
+}

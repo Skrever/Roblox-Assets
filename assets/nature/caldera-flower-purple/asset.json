@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-flower-purple",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "caldera",
+    "nature",
+    "flowerpurple"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Flower Purple",
+  "summary": "Flower Purple from the volcanic island world kit."
+}

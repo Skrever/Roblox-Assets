@@ -1,0 +1,35 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-sleeping-dragon",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "dragon",
+    "ridge",
+    "spines",
+    "breathing",
+    "animated",
+    "loop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Sleeping Dragon Ridge",
+  "summary": "A line of dorsal plates rises from the lava and slowly settles in a six-second breathing cycle.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "144 frames at 24 fps in Blender and GLB. GLB uses transform tracks. Dimensions on frame 1.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    108.3704,
+    25.9114,
+    31.7036
+  ]
+}

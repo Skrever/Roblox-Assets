@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "raid-thalor-whelp",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "dragon",
+    "whelp",
+    "pet",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Thalor Whelp",
+  "summary": "Young sea dragon with a short muzzle, paired horns and gold-edged blue wings.",
+  "pivot": "Root of the original 48-bone rig.",
+  "notes": "Bind pose with skin weights. No baked motion clips. The Blender timeline includes raid markers.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    17.14419,
+    7.27087,
+    9.39563
+  ]
+}

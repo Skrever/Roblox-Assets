@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-meteor-spent",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "meteor",
+    "rock",
+    "mining",
+    "stage-4"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Meteor · Spent",
+  "summary": "Dark circular impact scar with scattered basalt chunks after the final strike.",
+  "pivot": "Shared meteor origin at the impact site, Y up in GLB.",
+  "notes": "Final ground state with its own base.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    7.30323,
+    1.16091,
+    7.29078
+  ]
+}

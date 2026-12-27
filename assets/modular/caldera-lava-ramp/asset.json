@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "caldera-lava-ramp",
+  "category": "modular",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "caldera",
+    "volcanic",
+    "quarry",
+    "path",
+    "ramp",
+    "obsidian"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Caldera Lava Ramp",
+  "summary": "Sloped obsidian path with a level landing and four striped stone tiles for a volcanic quarry.",
+  "pivot": "Lower edge of the walkable surface, centered across its width.",
+  "collision": "Walkway and Landing only. All four tiles are decorative.",
+  "notes": "Rises 2.25 studs over 6.6 studs toward +Z in GLB, followed by a 2.06-stud landing. Vertex colors are in COLOR_0.",
+  "origin": "Crack Lava for Dragons / Caldera island.",
+  "size_studs": [
+    11.6,
+    2.74431,
+    8.66
+  ]
+}

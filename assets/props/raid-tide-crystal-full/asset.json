@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "raid-tide-crystal-full",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "crystal",
+    "mining",
+    "intact",
+    "stage-1"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Tide Crystal · Intact",
+  "summary": "Tall turquoise crystal with three bright rings and a basalt base, ready for the first strike.",
+  "pivot": "Shared crystal origin across all three damage stages.",
+  "notes": "Swap with raid-tide-crystal-split after the first hit.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    4.00761,
+    6.11,
+    4.03919
+  ]
+}

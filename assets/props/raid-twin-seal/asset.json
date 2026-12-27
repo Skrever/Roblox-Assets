@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "raid-twin-seal",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "rune",
+    "seal",
+    "socket",
+    "magic"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Twin Seal",
+  "summary": "Dark rune socket framed by concentric turquoise and gold rings.",
+  "notes": "The center accepts a separate rune graphic.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    6.85698,
+    6.85698,
+    0.85
+  ]
+}

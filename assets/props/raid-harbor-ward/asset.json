@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "raid-harbor-ward",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "ward",
+    "shield",
+    "pearl",
+    "gold"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Harbor Ward",
+  "summary": "Golden circular sea ward with a pearl center, turquoise arcs and six ice-blue studs.",
+  "notes": "Static defense emblem. Its motion is controlled by the game.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    11.71698,
+    12.1,
+    2.62
+  ]
+}

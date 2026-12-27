@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-fracture-2",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "meteor",
+    "fracture",
+    "debris",
+    "mining",
+    "stage-2"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Meteor Fracture · Stage 2",
+  "summary": "Six detachable shell plates with molten cut faces and a separate flash seam for strike 2.",
+  "pivot": "Shared meteor origin at the impact site, Y up in GLB.",
+  "notes": "Aligned to eruption-meteor-cracked. Animate the plates separately and toggle Seam2 for the impact flash.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    6.24166,
+    4.49167,
+    6.39651
+  ]
+}

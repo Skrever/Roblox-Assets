@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-volcano-emperor",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "dragon",
+    "crown",
+    "gold",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Volcano Emperor",
+  "summary": "Crowned volcanic dragon with flared golden wings, crimson spines and a star-shaped tail tip.",
+  "pivot": "Root of the original 48-bone rig.",
+  "notes": "Bind pose with skin weights. No baked motion clips.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    16.07457,
+    8.50459,
+    9.44095
+  ]
+}

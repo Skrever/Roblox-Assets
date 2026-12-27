@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "raid-tide-crystal-core",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "crystal",
+    "mining",
+    "core",
+    "stage-3"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Tide Crystal · Core",
+  "summary": "Exposed white and turquoise core left inside the last ring of a broken tide crystal.",
+  "pivot": "Shared crystal origin across all three damage stages.",
+  "notes": "Final stage of the tide crystal.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    4.00761,
+    4.76,
+    4.03919
+  ]
+}

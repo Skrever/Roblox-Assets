@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-obsidian-reef",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "obsidian",
+    "reef",
+    "crystal",
+    "rock"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Obsidian Reef",
+  "summary": "Low volcanic shelves with a small cluster of luminous turquoise crystals.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "Static shoreline scenery. Place the lower edges below the lava surface.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    17.7819,
+    7.2404,
+    13.6328
+  ]
+}

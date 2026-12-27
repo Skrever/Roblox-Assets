@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "raid-ancient-scale",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "scale",
+    "dragon",
+    "reward",
+    "collectible"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Ancient Scale",
+  "summary": "Faceted turquoise dragon scale with a raised gold border and branching central ridge.",
+  "notes": "Individual raid reward token.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    1.55392,
+    1.93583,
+    0.66131
+  ]
+}

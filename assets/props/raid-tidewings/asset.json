@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "raid-tidewings",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "wings",
+    "accessory",
+    "reward",
+    "gold"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Tidewings",
+  "summary": "Mirrored pair of blue wings with gold spars and turquoise shoulder gems.",
+  "notes": "TidewingL and TidewingR are separate meshes in a single pair. Add attachment logic for the target avatar.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    5.34062,
+    2.31405,
+    0.52
+  ]
+}

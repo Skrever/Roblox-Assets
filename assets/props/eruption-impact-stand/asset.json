@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-impact-stand",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "meteor",
+    "basalt",
+    "impact",
+    "base"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Meteor Impact Stand",
+  "summary": "Three-layer impact bed surrounded by thirteen individual basalt stones.",
+  "pivot": "Shared meteor origin at the impact site, Y up in GLB.",
+  "notes": "Bed, Vein, Crust and thirteen stones can move separately. Shared base for the first three meteor stages.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    7.16195,
+    0.74825,
+    7.11402
+  ]
+}

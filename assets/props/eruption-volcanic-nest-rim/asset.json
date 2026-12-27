@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-volcanic-nest-rim",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "nest",
+    "rim",
+    "cosmetic",
+    "obsidian"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Volcanic Nest Rim",
+  "summary": "Segmented obsidian rim with a bright gold lip and a red lava stripe for a dragon nest.",
+  "notes": "Decorative ring only. Align with the nest center.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    7.71831,
+    1.19,
+    7.98826
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-fire-columns",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "basalt",
+    "columns",
+    "lava",
+    "waterfall",
+    "animated",
+    "loop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Fire Columns",
+  "summary": "Tiered basalt columns with glowing fractures and four moving lava falls.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "72 frames at 24 fps in Blender and GLB. GLB playback needs morph targets and transform tracks. Dimensions on frame 1.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    50.4599,
+    33.4728,
+    26.5356
+  ]
+}

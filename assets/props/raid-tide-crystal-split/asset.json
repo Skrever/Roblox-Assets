@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "raid-tide-crystal-split",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "crystal",
+    "mining",
+    "split",
+    "stage-2"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Tide Crystal · Split",
+  "summary": "Damaged tide crystal with a broken crown, two rings and an angular fracture.",
+  "pivot": "Shared crystal origin across all three damage stages.",
+  "notes": "Intermediate stage between the intact crystal and its core.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    4.00761,
+    4.92,
+    4.03919
+  ]
+}

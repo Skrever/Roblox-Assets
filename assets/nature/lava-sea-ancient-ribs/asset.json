@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-ancient-ribs",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "bones",
+    "fossil",
+    "ribs",
+    "dragon"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Ancient Ribs",
+  "summary": "Three giant fossil ribs arch out of black rock along the lava shoreline.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "Static shoreline scenery. Place the lower edges below the lava surface.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    49.8352,
+    26.1498,
+    24.2937
+  ]
+}

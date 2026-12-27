@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "raid-thalor",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "dragon",
+    "boss",
+    "sea-serpent",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Thalor",
+  "summary": "Ancient sea dragon with sweeping gold horns, midnight wings and turquoise cheek fins.",
+  "pivot": "Root of the original 48-bone rig.",
+  "notes": "Bind pose with skin weights. No baked motion clips. The Blender timeline includes raid markers.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    18.02779,
+    7.27087,
+    9.83658
+  ]
+}

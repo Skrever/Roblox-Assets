@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-meteor-cracked",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "meteor",
+    "shell",
+    "mining",
+    "rock",
+    "stage-2"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Meteor · Cracked",
+  "summary": "Damaged meteor shell with exposed orange cracks. Stage 2 of the volcanic impact sequence.",
+  "pivot": "Shared meteor origin at the impact site, Y up in GLB.",
+  "notes": "Use with eruption-impact-stand, eruption-volcano-shard and eruption-fracture-2. The shell can fly independently.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    6.24166,
+    4.91479,
+    7.22571
+  ]
+}

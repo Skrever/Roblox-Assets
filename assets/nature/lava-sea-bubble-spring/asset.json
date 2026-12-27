@@ -1,0 +1,35 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-bubble-spring",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "lava",
+    "bubble",
+    "ripple",
+    "splash",
+    "animated",
+    "loop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Bubble Spring",
+  "summary": "Two offset lava bubbles swell, burst into droplets and send ripples across the surface.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "72 frames at 24 fps in Blender and GLB. GLB playback needs morph targets and transform tracks. Dimensions at rest on frame 32. The loop starts on frame 1.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    10.2786,
+    2.8521,
+    9.5285
+  ]
+}

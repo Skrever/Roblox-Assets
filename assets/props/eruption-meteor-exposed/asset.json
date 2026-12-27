@@ -1,0 +1,33 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-meteor-exposed",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "meteor",
+    "shell",
+    "mining",
+    "rock",
+    "stage-3"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Meteor · Exposed",
+  "summary": "Low fractured meteor shell after the second strike. Stage 3 of the volcanic impact sequence.",
+  "pivot": "Shared meteor origin at the impact site, Y up in GLB.",
+  "notes": "Use with eruption-impact-stand, eruption-volcano-shard and eruption-fracture-3. The shell can fly independently.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    7.85032,
+    3.56967,
+    7.67938
+  ]
+}

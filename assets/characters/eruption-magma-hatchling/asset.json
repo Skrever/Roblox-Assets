@@ -1,0 +1,32 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-magma-hatchling",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "dragon",
+    "hatchling",
+    "pet",
+    "rigged"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Magma Hatchling",
+  "summary": "Small volcanic dragon with amber eyes, broad orange wings and charcoal scales.",
+  "pivot": "Root of the original 48-bone rig.",
+  "notes": "Bind pose with skin weights. No baked motion clips.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    11.984,
+    6.505,
+    8.84559
+  ]
+}

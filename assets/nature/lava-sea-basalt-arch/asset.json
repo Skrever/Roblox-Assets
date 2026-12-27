@@ -1,0 +1,35 @@
+{
+  "style": "lowpoly",
+  "id": "lava-sea-basalt-arch",
+  "category": "nature",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "lava-sea",
+    "volcanic",
+    "environment",
+    "basalt",
+    "arch",
+    "lava",
+    "waterfall",
+    "animated",
+    "loop"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Basalt Arch",
+  "summary": "Natural basalt arch with molten streams running down the piers and from the crown.",
+  "pivot": "Sea level at Y = 0 in GLB and Z = 0 in Blender.",
+  "notes": "72 frames at 24 fps in Blender and GLB. GLB playback needs morph targets and transform tracks. Dimensions on frame 1.",
+  "origin": "Crack Lava for Dragons / Lava Sea II.",
+  "size_studs": [
+    54.0888,
+    31.6785,
+    23.5177
+  ]
+}

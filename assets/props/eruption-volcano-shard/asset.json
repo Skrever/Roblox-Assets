@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "eruption-volcano-shard",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "volcano-eruption",
+    "volcanic",
+    "crystal",
+    "shard",
+    "collectible",
+    "reward"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Volcano Shard",
+  "summary": "Angular volcanic crystal with two fiery points and a pale lightning vein.",
+  "notes": "Can be mounted as a removable meteor core.",
+  "origin": "Crack Lava for Dragons / Volcano Eruption.",
+  "size_studs": [
+    1.16,
+    2.0,
+    0.88396
+  ]
+}

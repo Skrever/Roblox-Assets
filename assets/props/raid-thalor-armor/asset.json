@@ -1,0 +1,31 @@
+{
+  "style": "lowpoly",
+  "id": "raid-thalor-armor",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "crack-lava",
+    "fantasy",
+    "ancient-dragon-raid",
+    "ocean",
+    "armor",
+    "scale",
+    "gold",
+    "dragon"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Thalor Armor Plate",
+  "summary": "Breakable navy scale with a gold rim and an icy blue fault down the center.",
+  "notes": "One detachable plate. The raid uses six instances around Thalor.",
+  "origin": "Crack Lava for Dragons / Ancient Dragon Raid.",
+  "size_studs": [
+    1.55392,
+    1.93583,
+    0.67608
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-crew-base",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "crew",
+    "spacesuit"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.fbx"
+  },
+  "name": "Base Crew Member",
+  "summary": "Rigged spacecraft base crew member with deck and sealed outfit variants.",
+  "notes": "Deck outfit visible. Switch Deck collections to Sealed for the helmet variant.",
+  "origin": "Orbital Breach / BASE"
+}

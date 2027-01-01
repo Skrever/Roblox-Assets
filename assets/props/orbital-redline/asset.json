@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-redline",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "equipment",
+    "collectible"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Redline",
+  "summary": "Redline collectible display prop with static details for equipment menus.",
+  "origin": "Orbital Breach / E02-Redline"
+}

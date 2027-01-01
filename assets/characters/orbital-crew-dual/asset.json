@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-crew-dual",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "crew",
+    "spacesuit"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend"
+  },
+  "name": "Chief Technician",
+  "summary": "Rigged spacecraft chief technician with deck and sealed outfit variants.",
+  "notes": "Deck outfit visible. Switch Deck collections to Sealed for the helmet variant.",
+  "origin": "Orbital Breach / DUAL"
+}

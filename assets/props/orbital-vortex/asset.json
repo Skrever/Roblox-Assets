@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-vortex",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "equipment",
+    "collectible"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Vortex",
+  "summary": "Vortex collectible display prop with static details for equipment menus.",
+  "origin": "Orbital Breach / A28-Vortex"
+}

@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-crew-hull",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "crew",
+    "spacesuit"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.fbx"
+  },
+  "name": "Hull Technician",
+  "summary": "Rigged spacecraft hull technician with deck and sealed outfit variants.",
+  "notes": "Deck outfit visible. Switch Deck collections to Sealed for the helmet variant.",
+  "origin": "Orbital Breach / HULL"
+}

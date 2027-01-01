@@ -1,0 +1,50 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-flint",
+  "category": "vehicles",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "spacecraft",
+    "fleet"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "preview": "preview.webp",
+    "textures": [
+      "textures/Alloy-color.png",
+      "textures/Alloy-normal.png",
+      "textures/Alloy-orm.png",
+      "textures/BaseColor.png",
+      "textures/Ceramic-color.png",
+      "textures/Ceramic-normal.png",
+      "textures/Ceramic-orm.png",
+      "textures/Diffuser-color.png",
+      "textures/Diffuser-normal.png",
+      "textures/Diffuser-orm.png",
+      "textures/EPDM-color.png",
+      "textures/EPDM-normal.png",
+      "textures/EPDM-orm.png",
+      "textures/Metallic.png",
+      "textures/Normal.png",
+      "textures/Optical-color.png",
+      "textures/Optical-normal.png",
+      "textures/Optical-orm.png",
+      "textures/Orbit-normal.png",
+      "textures/Orbit-orm.png",
+      "textures/Roughness.png",
+      "textures/Telemetry-color.png",
+      "textures/Telemetry-normal.png",
+      "textures/Telemetry-orm.png",
+      "textures/Webbing-color.png",
+      "textures/Webbing-normal.png",
+      "textures/Webbing-orm.png"
+    ]
+  },
+  "name": "Flint Demolition Ship",
+  "summary": "Flint demolition ship with interior decks, breakaway hull fittings and flight hardware.",
+  "notes": "Keep textures beside source.blend. Flight scripts and surrounding traffic excluded.",
+  "origin": "Orbital Breach / 08 Flint"
+}

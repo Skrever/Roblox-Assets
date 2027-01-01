@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-planet-crusher",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "equipment",
+    "collectible"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Planet Crusher",
+  "summary": "Planet Crusher collectible display prop with static details for equipment menus.",
+  "origin": "Orbital Breach / E12-PlanetCrusher"
+}

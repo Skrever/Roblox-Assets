@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-moonfall",
+  "category": "props",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "equipment",
+    "collectible"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.glb",
+    "preview": "preview.png"
+  },
+  "name": "Moonfall",
+  "summary": "Moonfall collectible display prop with static details for equipment menus.",
+  "origin": "Orbital Breach / E04-Moonfall"
+}

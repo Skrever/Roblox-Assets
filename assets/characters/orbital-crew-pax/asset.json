@@ -1,0 +1,20 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-crew-pax",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "crew",
+    "spacesuit"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend"
+  },
+  "name": "Passenger",
+  "summary": "Rigged spacecraft passenger with deck and sealed outfit variants.",
+  "notes": "Deck outfit visible. Switch Deck collections to Sealed for the helmet variant.",
+  "origin": "Orbital Breach / PAX"
+}

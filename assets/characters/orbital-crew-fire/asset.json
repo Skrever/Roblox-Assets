@@ -1,0 +1,21 @@
+{
+  "style": "lowpoly",
+  "id": "orbital-crew-fire",
+  "category": "characters",
+  "revision": 1,
+  "tags": [
+    "orbital-breach",
+    "sci-fi",
+    "crew",
+    "spacesuit"
+  ],
+  "verification": "local",
+  "files": {
+    "source": "source.blend",
+    "export": "model.fbx"
+  },
+  "name": "Firefighter",
+  "summary": "Rigged spacecraft firefighter with deck and sealed outfit variants.",
+  "notes": "Deck outfit visible. Switch Deck collections to Sealed for the helmet variant.",
+  "origin": "Orbital Breach / FIRE"
+}
